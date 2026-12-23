@@ -28,5 +28,5 @@ gem "turbo-rails", "~> 2.0"
 gem "devise-webauthn", "~> 0.6.0"
 
 group :development, :deploy do
-  gem "kamal", "~> 2.12"
+  gem "kamal", "~> 2.13"
 end
